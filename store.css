@@ -1,0 +1,128 @@
+body {
+    background-color: rgb(243, 248, 244);
+}
+
+.heading {
+    display: flex;
+    justify-content: center;
+}
+
+h1 {
+font-family: "Dancing Script", cursive;
+font-size: 60px;
+margin-top: auto;
+}
+
+h3 {
+font-family: "Dancing Script", cursive;
+font-size: 40px;
+margin-bottom: 10px;
+}
+
+.container {
+    display: flex;
+}
+
+.item {
+    height: 90vh;
+    background-size: cover;
+    flex: 1;
+    background-position: center;
+    font-family:"Dancing Script", cursive;
+    margin: 2px;
+    position: relative;
+}
+
+h2 {
+    position: absolute;
+    top: 15px;
+    left:20px;
+    background-color: #fff;
+    color:#000000;
+    font-size: 0;
+}
+
+.par {
+    position: absolute;
+    top:100px;
+    left:20px;
+    background-color: #fff;
+    color: #000000;
+    font-size: 0;
+}
+
+.price {
+    position: absolute;
+    bottom: 40px;
+    left: 20px;
+    background-color: #fff;
+    color: #000000;
+    font-size: 0;
+}
+
+.selected {
+    flex: 4;
+}
+
+.selected h2 {
+    font-size: 40px;
+    transition: all 1s ease-in;
+}
+
+.selected .par {
+    font-size: 20px;
+    transition: all 1s ease-in;
+}
+
+.selected .price {
+    font-size: 35px;
+    transition: all 1s ease-in;
+}
+
+.label{
+    font-family: "Dancing Script", cursive;
+    font-size: 30px;   
+}
+
+.text-input {
+    background-color: #fff;
+    border: none;
+    padding: 12px, 12px;
+    margin-top: 10px;
+}
+
+textarea {
+    position: relative;
+    top: 20px;
+}
+
+.btn {
+    font-family: "Dancing Script", cursive;
+    font-size: 30px;  
+    background-color: burlywood; 
+    flex: 1;
+}
+
+.one {
+ background-image: url(https://images.unsplash.com/photo-1616047006789-b7af5afb8c20?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDl8fHxlbnwwfHx8fHw%3D);   
+}
+
+.two {
+    background-image: url(https://images.unsplash.com/photo-1616046229478-9901c5536a45?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDV8fHxlbnwwfHx8fHw%3D);
+}
+
+.three {
+background-image: url(https://images.unsplash.com/photo-1616048056617-93b94a339009?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDgyfHx8ZW58MHx8fHx8);
+}
+
+.four {
+    background-image: url(https://images.unsplash.com/photo-1615874959474-d609969a20ed?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDEwMXx8fGVufDB8fHx8fA%3D%3D);
+}
+
+.five {
+    background-image: url(https://images.unsplash.com/photo-1616593918824-4fef16054381?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDI0fHx8ZW58MHx8fHx8);
+}
+
+.six {
+    background-image: url(https://images.unsplash.com/photo-1513161455079-7dc1de15ef3e?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDd8fHxlbnwwfHx8fHw%3D);
+}

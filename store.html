@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="heading">
+      <h1>We are finaly open!</h1>
+    </div>
+    <div class="container">
+      <div class="item one">
+        <h2>Elphaba</h2>
+        <p class="par">3 Seater Power Recliner Sofa with Storage Arms</p>
+        <p class="price">$3500</p>
+      </div>
+
+      <div class="item two">
+        <h2>The Globe Collection</h2>
+        <p class="par">Globe Wide Sideboard</p>
+        <p class="price">$1429</p>
+      </div>
+
+      <div class="item three selected">
+        <h2>Earth</h2>
+        <p class="par">Large Straight Edge Dining Table with 4 Dining Chairs</p>
+        <p class="price">$1356</p>
+      </div>
+
+      <div class="item four">
+        <h2>Hadley</h2>
+        <p class="par">Ottoman Bed Frame</p>
+        <p class="price">$699</p>
+      </div>
+
+      <div class="item five">
+        <h2>Madrid Desk</h2>
+        <p class="par">tunning Scandi desk in warm, solid oak</p>
+        <p class="price">$450</p>
+      </div>
+
+      <!-- <div class="item six">
+            <h2>Mando</h2>
+            <p class="par">3 Drawer Chest</p>
+            <p class="price">$350</p>
+        </div> -->
+    </div>
+    <div class="heading">
+      <h3>Send us a message</h3>
+    </div>
+    <form action="https://formspree.io/f/mqapnrnw" method="POST">
+      <div class="heading">
+        <label>
+          Your email:
+          <input
+            type="email"
+            class="text-input"
+            name="email"
+            placeholder="ex: sirbob@yahoo.com"
+            required
+          />
+        </label>
+      </div>
+      <div class="heading">
+        <label>
+          Your message:
+          <textarea
+            class="text-input"
+            name="message"
+            placeholder="Type here..."
+            required
+          ></textarea>
+        </label>
+      </div>
+      <br />
+      <!-- your other form fields go here -->
+      <div class="heading">
+        <button class="btn" type="submit">Send</button>
+      </div>
+    </form>
+
+    <script src="store.js"></script>
+  </body>
+</html>
